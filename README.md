@@ -160,6 +160,7 @@ Check whether your pages can be fetched, parsed and understood.
 - [Launchapp website check](https://launchapp.dev/website-check) 🆓 — LaunchApp's free tool that fetches one page the way a crawler would and checks whether AI crawlers are allowed, llms.txt exists, content is in the HTML before JavaScript, plus SEO and security-header basics. No account needed.
 - [Lighthouse](https://github.com/GoogleChrome/lighthouse) 🟢 — Automated auditing of performance, accessibility and best practices for web pages.
 - [Rich Results Test](https://search.google.com/test/rich-results) — Google's tool to test whether a page's structured data is eligible for rich results.
+- [seo-mcp](https://github.com/CancelYourSaas/seo-mcp) 🟢 🆓 🏠 — An MCP server that scores a site's AI-search readiness (AI crawler access, JS-only content, structured data, llms.txt) and runs live AI-visibility checks to see whether a site is cited for a prompt and who is cited instead.
 
 ## Research Papers and Studies
 
