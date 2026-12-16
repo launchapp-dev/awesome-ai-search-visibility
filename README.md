@@ -134,6 +134,7 @@ Tools that track whether and how a brand or site appears in AI answers.
 - [geo-aeo-tracker](https://github.com/danishashko/geo-aeo-tracker) 🟢 🏠 — Self-hosted AI visibility tracker with an MCP server and CLI for ChatGPT, Perplexity, Gemini and Google AI Mode.
 - [Limelit Open](https://github.com/limelit-co/open) 🟢 🏠 — Self-hosted AI visibility tracking in one Go binary with SQLite, MCP support and bring-your-own API keys.
 - [LLMrefs](https://llmrefs.com/) 💰 — Tracks brand visibility, rank and citations across ChatGPT, AI Overviews, Perplexity, Claude, Gemini and other answer engines.
+- [MaxGrowth Free AI Visibility Test](https://maxgrowth.ai/en/research/ai-visibility-test.html) 🆓 💰 — Runs five buyer questions across six AI assistants (ChatGPT, Perplexity, Gemini, Qwen, Doubao and DeepSeek) without sign-up to show brand mentions, peers and cited sources; vendor-run by MaxGrowth with paid ongoing monitoring.
 - [Nolyn AI Visibility Checker](https://www.nolyn.ai/tools/ai-visibility-checker) 🆓 — Runs eight buyer questions across four AI search surfaces and reports brand mention share alongside the domains cited in the answers.
 - [OtterlyAI](https://otterly.ai/) 💰 — AI search monitoring for ChatGPT, Google AI Overviews, AI Mode, Gemini, Claude and other engines.
 - [Peec AI](https://peec.ai/) 💰 — AI search platform that helps marketing teams see how their brands are discovered and represented.
