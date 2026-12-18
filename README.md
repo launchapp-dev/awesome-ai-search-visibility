@@ -130,6 +130,7 @@ Tools that track whether and how a brand or site appears in AI answers.
 
 - [Ahrefs Brand Radar](https://ahrefs.com/brand-radar) 💰 — Ahrefs feature for tracking AI visibility across prompts from several AI tools, with the option to add your own prompts.
 - [AthenaHQ](https://www.athenahq.ai/) 💰 — Commercial AEO and GEO platform for visibility in AI answers.
+- [Bing Copilot AI Answers API](https://apify.com/johnvc/bing-copilot-api) 💰 🆓 — Unofficial API on Apify that returns the answer Microsoft Copilot gives in Bing for a query, with its cited sources and brand mentions, as JSON, so a team can check which pages and brands Copilot cites.
 - [elmo](https://github.com/elmohq/elmo) 🟢 🏠 — Open-source, self-hostable platform tracking how ChatGPT, Claude, Perplexity, Gemini, Copilot, Grok and Google AI Overviews mention and cite a brand.
 - [geo-aeo-tracker](https://github.com/danishashko/geo-aeo-tracker) 🟢 🏠 — Self-hosted AI visibility tracker with an MCP server and CLI for ChatGPT, Perplexity, Gemini and Google AI Mode.
 - [Google AI Overview API](https://apify.com/johnvc/Google-AI-Overview-API) 💰 🆓 — Unofficial API on Apify that returns the AI Overview Google shows for a query, with its cited sources, as JSON, so a team can check which pages and brands the overview cites.
