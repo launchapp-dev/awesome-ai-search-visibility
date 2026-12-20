@@ -129,6 +129,7 @@ Schema.org markup and the tooling around it.
 Tools that track whether and how a brand or site appears in AI answers.
 
 - [Ahrefs Brand Radar](https://ahrefs.com/brand-radar) 💰 — Ahrefs feature for tracking AI visibility across prompts from several AI tools, with the option to add your own prompts.
+- [AI Visibility Tracker](https://ai-visibility.richexplorer.com/) 💰 — Mac and Windows desktop app that sends your prompts to ChatGPT, Perplexity, Claude, Gemini and Grok through their APIs with your own keys and reports which answers name or cite your brand; $29 one-time licence, with provider API usage billed separately.
 - [AthenaHQ](https://www.athenahq.ai/) 💰 — Commercial AEO and GEO platform for visibility in AI answers.
 - [elmo](https://github.com/elmohq/elmo) 🟢 🏠 — Open-source, self-hostable platform tracking how ChatGPT, Claude, Perplexity, Gemini, Copilot, Grok and Google AI Overviews mention and cite a brand.
 - [geo-aeo-tracker](https://github.com/danishashko/geo-aeo-tracker) 🟢 🏠 — Self-hosted AI visibility tracker with an MCP server and CLI for ChatGPT, Perplexity, Gemini and Google AI Mode.
