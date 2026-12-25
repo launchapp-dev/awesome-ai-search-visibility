@@ -160,6 +160,7 @@ Measuring visits that come from AI assistants and how AI bots crawl your site.
 
 Check whether your pages can be fetched, parsed and understood.
 
+- [Broadcastwell AI crawler access checker](https://app.broadcastwell.com/tools/ai-access-checker) 🆓 — Tests one page for AI crawlers: robots.txt rules, robots meta tags, the HTTP answer, and the text in the raw HTML.
 - [Is Your Site Agent-Ready?](https://isitagentready.com/) — Scans a site across five categories (Discoverability, Content Accessibility, Bot Access Control, Protocol Discovery, Commerce) for agent-readiness.
 - [Launchapp website check](https://launchapp.dev/website-check) 🆓 — LaunchApp's free tool that fetches one page the way a crawler would and checks whether AI crawlers are allowed, llms.txt exists, content is in the HTML before JavaScript, plus SEO and security-header basics. No account needed.
 - [Lighthouse](https://github.com/GoogleChrome/lighthouse) 🟢 — Automated auditing of performance, accessibility and best practices for web pages.
