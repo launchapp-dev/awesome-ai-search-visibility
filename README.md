@@ -143,6 +143,7 @@ Tools that track whether and how a brand or site appears in AI answers.
 - [Profound](https://www.tryprofound.com/) 💰 — AI marketing platform for seeing what customers ask AI and measuring results.
 - [Scrunch](https://scrunch.com/) 💰 — Monitors brand presence in AI search and delivers content directly to AI agents.
 - [Semrush AI Visibility](https://www.semrush.com/ai-seo/) 💰 — Semrush's tracker for AI mentions across ChatGPT, Google AI and other AI platforms.
+- [Staila AI Visibility Checker](https://staila.app/ai-visibility-checker) 🆓 — Asks ChatGPT, Gemini and Claude five buyer questions and reports how many of the 15 answers name a brand and which brands are named instead; vendor-run by Staila, an AI SEO and GEO agency, and asks for a work email.
 
 ## Analytics for AI Referral Traffic and Crawler Activity
 
