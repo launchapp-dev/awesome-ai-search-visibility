@@ -192,6 +192,7 @@ Practical write-ups from practitioners and vendors.
 - [Cloudflare: The crawl-to-click gap](https://blog.cloudflare.com/crawlers-click-ai-bots-training/) — Cloudflare data on AI bot crawling, training share and referrals back to publishers.
 - [How to rank in ChatGPT search (Launchapp)](https://launchapp.dev/guides/how-to-rank-in-chatgpt-search) — LaunchApp's guide summarizing what OpenAI documents about ChatGPT search, an eligibility checklist, and how to write citable pages. Maintainer's own resource.
 - [Vercel: How we're adapting SEO for LLMs and AI search](https://vercel.com/blog/how-were-adapting-seo-for-llms-and-ai-search) — Vercel's account of changing its SEO approach for LLM visibility.
+- [Which websites AI answers use when people ask what to buy (BestAffiliatePrograms.cc)](https://bestaffiliateprograms.cc/data/ai-answer-sources) 🆓 — Vendor study that asked Perplexity's answer engine for the best product of 322 kinds and counts the websites its answers used, with the most used per field and the method; the full lists are sold.
 
 ## Related Lists
 
